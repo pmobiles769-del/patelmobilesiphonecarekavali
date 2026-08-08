@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patel iPhone Care Kavali | Mobiles, Accessories &amp; Repairs</title>
+<meta name="description" content="Patel iPhone Care Kavali — Mobiles, Cases, Tempered Glass, UV Glass, Chargers, Earbuds &amp; Repair Services in Kavali.">
+<link rel="icon" href="images/placeholder.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="page-loader" id="pageLoader"><div class="loader-ring"></div></div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><rect x="7" y="2" width="10" height="20" rx="2.5"/><line x1="11" y1="18" x2="13" y2="18"/></svg>
+      </span>
+      <span>Patel iPhone Care<span class="brand-sub">Kavali</span></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="categories.html">Categories</a>
+      <a href="products.html">Search</a>
+      <a href="login.html">Admin Login</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-copy">
+      <div class="eyebrow" style="color:#ffb385">Kavali's trusted iPhone &amp; mobile specialists</div>
+      <h1 class="hero-title">Welcome to <span>Patel iPhone Care Kavali</span></h1>
+      <p class="hero-subtitle">Mobiles, Cases, Tempered Glass, UV Glass, Chargers, Earbuds &amp; Repair Services — all under one roof, backed by genuine parts and expert hands.</p>
+      <div class="hero-cta">
+        <a href="products.html" class="btn btn-accent">Browse Products</a>
+        <a href="#contact" class="btn btn-outline-light">Get Directions</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>7</strong><span>Product Categories</span></div>
+        <div class="hero-stat"><strong>100%</strong><span>Genuine Accessories</span></div>
+        <div class="hero-stat"><strong>Same-Day</strong><span>Repair Service</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="orbit-badge b1"><span class="dot"></span> Live stock updates</div>
+      <div class="phone-frame">
+        <div class="pulse-glow"></div>
+        <svg class="pulse-line" viewBox="0 0 220 46" xmlns="http://www.w3.org/2000/svg">
+          <polyline points="0,23 45,23 58,6 72,40 86,23 220,23" fill="none" stroke="#ff7a30" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="orbit-badge b2"><span class="dot"></span> Genuine parts only</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEARCH ================= -->
+<section class="search-section">
+  <div class="container">
+    <div style="position:relative;">
+      <div class="search-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="globalSearchInput" placeholder='Search by product, model or category — try "Y20" or "One Plus"'>
+        <button class="btn btn-primary btn-sm" onclick="document.getElementById('globalSearchInput').dispatchEvent(new KeyboardEvent('keydown',{key:'Enter'}))">Search</button>
+      </div>
+      <div class="search-results-dropdown" id="searchDropdown"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+<section class="section" id="categories">
+  <div class="container">
+    <div class="section-head center">
+      <div class="eyebrow">Shop by category</div>
+      <h2>Everything your iPhone needs</h2>
+      <p>Tap a category to see live stock, pricing and rack location.</p>
+    </div>
+    <div class="category-grid" id="categoryGrid"></div>
+  </div>
+</section>
+
+<!-- ================= FEATURED / WHY US ================= -->
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="section-head center">
+      <div class="eyebrow">Why Patel iPhone Care</div>
+      <h2>Care that goes beyond the sale</h2>
+    </div>
+    <div class="category-grid" id="whyUsGrid"></div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Visit us</div>
+      <h2>Contact &amp; Location</h2>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="contact-card">
+          <div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.99.35 1.97.65 2.91a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.17-1.22a2 2 0 0 1 2.11-.45c.94.3 1.92.52 2.91.65A2 2 0 0 1 22 16.92Z"/></svg></div>
+          <div><h4 style="margin:0 0 4px;font-size:15px;">Call Us</h4><p style="margin:0;">+91 9492965093</p></div>
+        </div>
+        <div class="contact-card">
+          <div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><h4 style="margin:0 0 4px;font-size:15px;">Address</h4><p style="margin:0;">uaday giri bridge, Kavali, Nellore District, Andhra Pradesh</p></div>
+        </div>
+        <div class="contact-card">
+          <div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div><h4 style="margin:0 0 4px;font-size:15px;">Hours</h4><p style="margin:0;">Mon – Sun: 9:00AM – 9:30 PM</p></div>
+        </div>
+      </div>
+      <div class="map-embed">
+        <iframe src="https://www.google.com/maps?q=Kavali,Andhra+Pradesh&output=embed" loading="lazy" title="Shop location on Google Maps"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4 style="color:#fff;">Patel iPhone Care Kavali</h4>
+        <p style="color:rgba(255,255,255,.65);font-size:13.5px;">Your trusted destination for mobiles, accessories and expert repair services in Kavali.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="products.html">All Products</a>
+        <a href="login.html">Admin Login</a>
+      </div>
+      <div>
+        <h4>Categories</h4>
+        <a href="products.html?category=Mobiles">Mobiles</a>
+        <a href="products.html?category=Repairs">Repairs</a>
+        <a href="products.html?category=Chargers">Chargers</a>
+        <a href="products.html?category=Earbuds">Earbuds</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+919492965093">+91 9492965093</a>
+        <a href="mailto:123vamsi24@gmail.com">123vamsi24@gmail.com</a>
+        <a href="#contact">Get Directions</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> Patel iPhone Care Kavali. All rights reserved.</span>
+      <span>Built with care in Kavali</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= FLOATING ACTIONS ================= -->
+<div class="floating-actions">
+  <a class="fab whatsapp" href="https://wa.me/9492965093" target="_blank" rel="noopener" title="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1s-.6.8-.8.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-1.9-1.2 7.1 7.1 0 0 1-1.3-1.6c-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.2-.4a.5.5 0 0 0 0-.5c-.1-.1-.5-1.3-.7-1.8-.2-.4-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.8 2 4.7 4.7 0 0 0 1 2.5 10.7 10.7 0 0 0 4.1 3.6c.6.2 1 .4 1.4.5a3.4 3.4 0 0 0 1.5.1 2.5 2.5 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c-.1-.1-.2-.2-.4-.3Z"/></svg>
+  </a>
+  <a class="fab call" href="tel+: 9492965093" title="Call the shop">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.99.35 1.97.65 2.91a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.17-1.22a2 2 0 0 1 2.11-.45c.94.3 1.92.52 2.91.65A2 2 0 0 1 22 16.92Z"/></svg>
+  </a>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  function renderCategoryGrid() {
+    const grid = document.getElementById('categoryGrid');
+    grid.innerHTML = CATEGORIES.map(c => `
+      <a class="category-card" href="products.html?category=${encodeURIComponent(c.key)}">
+        <div class="category-icon">${CATEGORY_ICONS[c.icon]}</div>
+        <h3>${c.label}</h3>
+        <span>${c.desc}</span>
+      </a>
+    `).join('');
+  }
+  renderCategoryGrid();
+
+  function renderWhyUsGrid() {
+    const items = [
+      { icon: 'repair', title: 'Expert Repairs', desc: 'Screen, battery & hardware fixes done right.' },
+      { icon: 'uv', title: 'Genuine Accessories', desc: 'UV glass, cases & chargers you can trust.' },
+      { icon: 'phone', title: 'Live Stock', desc: 'See real-time availability before you visit.' },
+      { icon: 'earbuds', title: 'Friendly Service', desc: 'Straightforward advice, no upselling.' },
+    ];
+    document.getElementById('whyUsGrid').innerHTML = items.map(i => `
+      <div class="category-card">
+        <div class="category-icon">${CATEGORY_ICONS[i.icon]}</div>
+        <h3>${i.title}</h3>
+        <span>${i.desc}</span>
+      </div>
+    `).join('');
+  }
+  renderWhyUsGrid();
+</script>
+</body>
+</html>

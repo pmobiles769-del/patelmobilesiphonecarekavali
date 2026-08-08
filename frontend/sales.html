@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sales History | Patel iPhone Care Kavali</title>
+<link rel="icon" href="images/placeholder.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="page-loader" id="pageLoader"><div class="loader-ring"></div></div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><rect x="7" y="2" width="10" height="20" rx="2.5"/><line x1="11" y1="18" x2="13" y2="18"/></svg></span>
+      <span>Patel iPhone Care<span class="brand-sub">Kavali · Admin</span></span>
+    </a>
+    <div class="header-actions">
+      <a href="admin.html" class="btn btn-ghost btn-sm">Dashboard</a>
+      <button class="btn btn-sm btn-danger" id="logoutBtn">Logout</button>
+    </div>
+  </div>
+</header>
+
+<div class="admin-shell">
+  <aside class="admin-sidebar">
+    <a href="admin.html#dashboard">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+      Dashboard
+    </a>
+    <a href="admin.html#products">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 7 12 3 4 7l8 4 8-4Z"/><path d="M4 7v10l8 4 8-4V7"/><path d="M12 11v10"/></svg>
+      Products
+    </a>
+    <a href="sales.html" class="active">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>
+      Sales History
+    </a>
+  </aside>
+
+  <main class="admin-main">
+    <div class="section-head" style="margin-bottom:24px;">
+      <div class="eyebrow">Records</div>
+      <h2 style="margin:0;">Sales History</h2>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <h2>Filters</h2>
+      </div>
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Search (Product / Model)</label>
+          <input type="text" class="form-control" id="salesSearchInput" placeholder="e.g. Vivo Y20">
+        </div>
+        <div class="form-group">
+          <label>Filter by Date</label>
+          <input type="date" class="form-control" id="salesDateInput">
+        </div>
+      </div>
+      <div style="display:flex;gap:10px;">
+        <button class="btn btn-primary btn-sm" id="applyFiltersBtn">Apply Filters</button>
+        <button class="btn btn-ghost btn-sm" id="clearFiltersBtn">Clear</button>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <h2>Transactions</h2>
+        <span id="salesSummary" style="font-size:13.5px;color:var(--slate);"></span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Date &amp; Time</th><th>Product</th><th>Model</th><th>Selling Price</th><th>Qty</th><th>Total Amount</th><th>Action</th></tr>
+          </thead>
+          <tbody id="salesBody">
+            <tr><td colspan="7" style="text-align:center;padding:30px;color:var(--slate);">Loading sales...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+<script src="js/sales.js"></script>
+</body>
+</html>

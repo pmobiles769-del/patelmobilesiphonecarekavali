@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Details | Patel iPhone Care Kavali</title>
+<link rel="icon" href="images/placeholder.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="page-loader" id="pageLoader"><div class="loader-ring"></div></div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><rect x="7" y="2" width="10" height="20" rx="2.5"/><line x1="11" y1="18" x2="13" y2="18"/></svg></span>
+      <span>Patel iPhone Care<span class="brand-sub">Kavali</span></span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="categories.html">Categories</a>
+      <a href="products.html">Search</a>
+      <a href="login.html">Admin Login</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <a href="products.html" style="display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;color:var(--slate);margin-bottom:22px;">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+      Back to Products
+    </a>
+
+    <div id="pdContent" class="pd-grid">
+      <div class="skeleton" style="aspect-ratio:1/1;border-radius:24px;"></div>
+      <div>
+        <div class="skeleton" style="height:14px;width:30%;margin-bottom:12px;"></div>
+        <div class="skeleton" style="height:34px;width:70%;margin-bottom:16px;"></div>
+        <div class="skeleton" style="height:60px;width:100%;"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> Patel iPhone Care Kavali. All rights reserved.</span>
+      <span><a href="index.html">Back to Home</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ BUY NOW MODAL ============ -->
+<div class="modal-overlay" id="buyModal">
+  <div class="modal">
+    <button class="modal-close" id="closeBuyModal" aria-label="Close">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div id="buyStepForm">
+      <h3 style="margin-bottom:18px;">Buy Now</h3>
+      <div class="modal-product" id="modalProductInfo"></div>
+      <div class="form-group">
+        <label>Quantity</label>
+        <div class="qty-stepper">
+          <button type="button" id="qtyMinus">−</button>
+          <input type="number" id="buyQty" value="1" min="1">
+          <button type="button" id="qtyPlus">+</button>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Enter Selling Price (₹)</label>
+        <input type="number" class="form-control" id="buySellingPrice" min="0" step="0.01">
+      </div>
+      <div class="modal-total"><span>Total</span><span id="modalTotal">₹0</span></div>
+      <button class="btn btn-accent btn-block" id="confirmPurchaseBtn">Confirm Purchase</button>
+    </div>
+    <div id="buySuccess" class="hidden text-center">
+      <div class="success-check"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m5 13 4 4L19 7"/></svg></div>
+      <h3>Thank you for shopping at<br>Patel iPhone Care Kavali</h3>
+      <p style="margin-top:8px;">Your purchase has been recorded successfully.</p>
+      <button class="btn btn-primary btn-block" id="closeSuccessBtn" style="margin-top:12px;">Done</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+<script src="js/product-details.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
